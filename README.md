@@ -18,3 +18,5 @@
 -  Ask me about **JavaScript, React, or Python**
 -  Fun fact: **I code better with coffee.**
 
+“To fill one hole, you must not dig another.”
+— Piyush Singh
