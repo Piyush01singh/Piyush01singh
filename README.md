@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Piyush%20Singh&fontSize=70&animation=fadeIn" width="100%" />
 
-  <h3>  Full Stack Developer | Problem Solver | Tech Enthusiast </h3>
+  <h3>  Full Stack Developer | Problem Solver | AI/ML </h3>
 
   <p align="center">
     <a href="https://www.linkedin.com/in/piyush-singh-9b6248380/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
