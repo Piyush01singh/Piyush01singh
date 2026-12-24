@@ -11,6 +11,12 @@
 
 ---
 
+### Featured projects
+
+**[Skillpick](https://github.com/Piyush01singh/skillpick)** searches 1,200 agent skills locally from a terminal or an MCP client. [See a sample search](https://github.com/Piyush01singh/skillpick/blob/main/docs/DEMO.md) or [connect your assistant](https://github.com/Piyush01singh/skillpick/blob/main/docs/TUTORIALS.md).
+
+**[Wall Notes](https://github.com/Piyush01singh/Wall-notes)** is a React and TypeScript notebook with page search and optional Gemini summaries. [Try the demo](https://wall-notes.netlify.app/) with sample notes stored in your browser.
+
 ###  About Me
 - I’m currently working on **Modern Web Applications**
 -  I’m currently learning **competitive programming & Cloud Architecture**
